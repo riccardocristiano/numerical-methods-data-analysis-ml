@@ -98,6 +98,7 @@ The algorithms were initially tested on handwritten digits and then applied to s
 
 A specific experiment investigated sensitivity to initialization.
 
+![K-means and K-medoids initialization comparison](figures/clustering_initialization1.png)
 ![K-means and K-medoids initialization comparison](figures/clustering_initialization.png)
 
 *Comparison of K-means and K-medoids under a deliberately poor initialization.*
